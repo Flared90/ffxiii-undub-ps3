@@ -1,0 +1,17 @@
+# Nessun file del gioco deve finire nel repository
+PS3_GAME/
+*.ps3.bin
+*.wmp
+*.scd
+*.ztr
+*.imgb
+*.xgr
+*.xfv
+*.pkg
+*.iso
+*.elf
+*.ELF
+EBOOT*
+PARAM.*
+__pycache__/
+*.pyc
